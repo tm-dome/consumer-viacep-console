@@ -1,0 +1,14 @@
+c:\Users\324255684\Documents\ConsumerViaCep\ConsumeViaCep\bin\Debug\net8.0\ConsumeViaCep.exe
+C:\Users\324255684\Documents\ConsumerViaCep\ConsumeViaCep\bin\Debug\net8.0\ConsumeViaCep.deps.json
+C:\Users\324255684\Documents\ConsumerViaCep\ConsumeViaCep\bin\Debug\net8.0\ConsumeViaCep.runtimeconfig.json
+c:\Users\324255684\Documents\ConsumerViaCep\ConsumeViaCep\bin\Debug\net8.0\ConsumeViaCep.dll
+c:\Users\324255684\Documents\ConsumerViaCep\ConsumeViaCep\bin\Debug\net8.0\ConsumeViaCep.pdb
+c:\Users\324255684\Documents\ConsumerViaCep\ConsumeViaCep\obj\Debug\net8.0\ConsumeViaCep.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\324255684\Documents\ConsumerViaCep\ConsumeViaCep\obj\Debug\net8.0\ConsumeViaCep.AssemblyInfoInputs.cache
+c:\Users\324255684\Documents\ConsumerViaCep\ConsumeViaCep\obj\Debug\net8.0\ConsumeViaCep.AssemblyInfo.cs
+c:\Users\324255684\Documents\ConsumerViaCep\ConsumeViaCep\obj\Debug\net8.0\ConsumeViaCep.csproj.CoreCompileInputs.cache
+c:\Users\324255684\Documents\ConsumerViaCep\ConsumeViaCep\obj\Debug\net8.0\ConsumeViaCep.dll
+c:\Users\324255684\Documents\ConsumerViaCep\ConsumeViaCep\obj\Debug\net8.0\refint\ConsumeViaCep.dll
+c:\Users\324255684\Documents\ConsumerViaCep\ConsumeViaCep\obj\Debug\net8.0\ConsumeViaCep.pdb
+C:\Users\324255684\Documents\ConsumerViaCep\ConsumeViaCep\obj\Debug\net8.0\ConsumeViaCep.genruntimeconfig.cache
+C:\Users\324255684\Documents\ConsumerViaCep\ConsumeViaCep\obj\Debug\net8.0\ref\ConsumeViaCep.dll
